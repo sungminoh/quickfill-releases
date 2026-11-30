@@ -6,6 +6,28 @@
     <description>Updates for QuickFill for Mac</description>
     <language>en</language>
     <item>
+      <title>1.0.7</title>
+      <pubDate>Mon, 30 Nov 2026 22:34:40 GMT</pubDate>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>1.0.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/sungminoh/quickfill-releases/releases/tag/v1.0.7</link>
+      <description sparkle:format="markdown">- **Delete the API keys too**: **Erase All Data on This Mac…** and **Delete QuickFill Data from iCloud…** now let you choose between keeping the API keys and deleting them as well. Deleting them removes every QuickFill API key from iCloud Keychain, so your other devices lose them too.
+- The backup and restore messages now say that API keys come through iCloud Keychain, rather than asking you to enter them again.
+
+To update from 1.0.1 or earlier: quit QuickFill from the menu bar, open the DMG and drag QuickFill into Applications, replacing the old copy. Your settings, history and downloaded models are kept.
+
+Requires macOS 15 or later on an Apple silicon Mac.
+
+---
+
+- **API 키까지 삭제**: **이 Mac의 데이터 모두 지우기…**와 **iCloud에서 QuickFill 데이터 삭제…**에서 API 키를 남길지 함께 지울지 고를 수 있습니다. 함께 지우면 QuickFill의 API 키가 iCloud 키체인에서 모두 지워져 다른 기기에서도 사라집니다.
+- 백업과 복원 안내가 API 키를 다시 입력하라고 하는 대신, iCloud 키체인으로 전달된다고 알려 줍니다.
+
+1.0.1 이하에서 업데이트하려면: 메뉴 막대에서 QuickFill을 종료하고, DMG를 열어 QuickFill을 응용 프로그램 폴더에 끌어 놓아 기존 앱을 대치하세요. 설정, 기록, 받은 모델은 그대로 남습니다.</description>
+      <enclosure url="https://github.com/sungminoh/quickfill-releases/releases/download/v1.0.7/QuickFill.dmg" length="43270055" type="application/octet-stream" sparkle:edSignature="bsGf5fWNh7elclp4K398IXxezv2CZRVMh4BV6h2XyahZ3Z4YyJXZkYluNjBX2NeKsiXGWWJvvCQpT+ypO3tyCg==" />
+    </item>
+    <item>
       <title>1.0.6</title>
       <pubDate>Fri, 27 Nov 2026 19:20:50 GMT</pubDate>
       <sparkle:version>8</sparkle:version>
