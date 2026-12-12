@@ -6,6 +6,30 @@
     <description>Updates for QuickFill for Mac</description>
     <language>en</language>
     <item>
+      <title>1.0.9</title>
+      <pubDate>Sat, 12 Dec 2026 01:06:50 GMT</pubDate>
+      <sparkle:version>15</sparkle:version>
+      <sparkle:shortVersionString>1.0.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/sungminoh/quickfill-releases/releases/tag/v1.0.9</link>
+      <description sparkle:format="markdown">- **Tell it what to do**: in the panel's AI tab, type an instruction in the search field and choose **Run as Instruction**, or dictate it, over the texts you pick (any number, or none to write something new). The result opens as a conversation: follow up to refine it or ask about it, then insert or replace with any turn's result. Recent conversations can be picked up again, and older ones from the run history with **Continue This Conversation**.
+- **About Me and My Style** (Settings › AI Actions › About Me): facts you want in your writing, and a style that **Make from History** drafts from your own dictations and snippets for you to edit before it's saved. Both go with every instruction and with actions that have **Use About Me and My Style** on, and they sync to your iPhone and iPad. With an API connection they are sent to that provider; see the [privacy policy](https://sungminoh.github.io/pages/quickfill/privacy/).
+- A fuller, shaded app icon.
+
+To update from 1.0.1 or earlier: quit QuickFill from the menu bar, open the DMG and drag QuickFill into Applications, replacing the old copy. Your settings, history and downloaded models are kept.
+
+Requires macOS 15 or later on an Apple silicon Mac.
+
+---
+
+- **직접 지시**: 패널의 AI 탭 검색칸에 지시를 입력하고 **지시로 실행**을 고르거나 말로 지시하세요. 고른 텍스트(여러 개 가능, 고르지 않으면 새로 씀)에 대해 실행됩니다. 결과는 대화로 열려, 이어서 지시해 다듬거나 물어보고 어느 차례의 결과든 넣거나 바꿀 수 있습니다. 최근 대화는 다시 이어갈 수 있고, 오래된 대화는 실행 기록의 **이 대화 이어가기**로 이어갑니다.
+- **나에 대해**(설정 › AI 액션 › 나에 대해): 글에 쓰이길 바라는 나에 대한 정보와, **기록에서 만들기**로 내 받아쓰기와 스니펫에서 만들어 저장하기 전에 고칠 수 있는 내 말투. 직접 지시할 때마다, 그리고 **나에 대한 정보·말투 사용**을 켠 액션과 함께 보내며, iPhone·iPad와 동기화됩니다. API 연결을 쓰면 그 서비스로 전송됩니다. [개인정보처리방침](https://sungminoh.github.io/pages/quickfill/privacy/#ko)을 참고하세요.
+- 더 꽉 차고 입체감 있는 앱 아이콘.
+
+1.0.1 이하에서 업데이트하려면: 메뉴 막대에서 QuickFill을 종료하고, DMG를 열어 QuickFill을 응용 프로그램 폴더에 끌어 놓아 기존 앱을 대치하세요. 설정, 기록, 받은 모델은 그대로 남습니다.</description>
+      <enclosure url="https://github.com/sungminoh/quickfill-releases/releases/download/v1.0.9/QuickFill.dmg" length="44147029" type="application/octet-stream" sparkle:edSignature="e8ZkIuokMdMmNdTRYL7Fl29F8sm5LS5xfwd+h6J500XT8I+B/V/5zskX8mv8W2yd8Ap1m3Uqb2B3OphjPUeLDg==" />
+    </item>
+    <item>
       <title>1.0.7</title>
       <pubDate>Mon, 30 Nov 2026 22:34:40 GMT</pubDate>
       <sparkle:version>9</sparkle:version>
