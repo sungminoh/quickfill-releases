@@ -6,6 +6,30 @@
     <description>Updates for QuickFill for Mac</description>
     <language>en</language>
     <item>
+      <title>1.1.0</title>
+      <pubDate>Mon, 14 Dec 2026 19:40:58 GMT</pubDate>
+      <sparkle:version>16</sparkle:version>
+      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/sungminoh/quickfill-releases/releases/tag/v1.1.0</link>
+      <description sparkle:format="markdown">- **Live transcription**: the dictation HUD shows the text while you speak. In the speech model list, choose **Apple Speech** (macOS 26 and later, run on your Mac) or **OpenAI** or **Gemini Live Transcription** (your own API key; the audio goes to that provider, see the [privacy policy](https://sungminoh.github.io/pages/quickfill/privacy/)). Gemini handles recordings of any length up to the 15-minute limit.
+- When the OpenAI or Gemini key is missing, the HUD and the speech model page take you straight to where you enter it.
+- New built-in AI action: **Bottom Line First**.
+
+To update from 1.0.1 or earlier: quit QuickFill from the menu bar, open the DMG and drag QuickFill into Applications, replacing the old copy. Your settings, history and downloaded models are kept.
+
+Requires macOS 15 or later on an Apple silicon Mac.
+
+---
+
+- **실시간 받아쓰기**: 말하는 동안 받아쓰기 HUD에 글자가 보입니다. 음성 모델 목록에서 **Apple 음성 인식**(macOS 26 이상, Mac 안에서 처리) 또는 **OpenAI·Gemini 실시간 받아쓰기**(내 API 키 사용, 음성이 해당 제공자에게 전송됨. [개인정보처리방침](https://sungminoh.github.io/pages/quickfill/privacy/#ko) 참고)를 고르세요. Gemini는 15분 제한까지 길이에 상관없이 받아씁니다.
+- OpenAI·Gemini 키가 없으면 HUD와 음성 모델 화면에서 바로 키를 입력하는 곳으로 이동합니다.
+- 새 기본 AI 액션: **두괄식 정리**.
+
+1.0.1 이하에서 업데이트하려면: 메뉴 막대에서 QuickFill을 종료하고, DMG를 열어 QuickFill을 응용 프로그램 폴더에 끌어 놓아 기존 앱을 대치하세요. 설정, 기록, 받은 모델은 그대로 남습니다.</description>
+      <enclosure url="https://github.com/sungminoh/quickfill-releases/releases/download/v1.1.0/QuickFill.dmg" length="44478777" type="application/octet-stream" sparkle:edSignature="GHCVh8170P5h5gG4qATXLxTqkwtklWDTMUVgyDR+e8Y/zhrEKZF+voEyTyGTQEZK0sG9V2vZ47Vfs5EgFhsxAg==" />
+    </item>
+    <item>
       <title>1.0.9</title>
       <pubDate>Sat, 12 Dec 2026 01:06:50 GMT</pubDate>
       <sparkle:version>15</sparkle:version>
