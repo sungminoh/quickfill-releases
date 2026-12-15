@@ -6,6 +6,32 @@
     <description>Updates for QuickFill for Mac</description>
     <language>en</language>
     <item>
+      <title>1.1.1</title>
+      <pubDate>Tue, 15 Dec 2026 02:58:04 GMT</pubDate>
+      <sparkle:version>17</sparkle:version>
+      <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/sungminoh/quickfill-releases/releases/tag/v1.1.1</link>
+      <description sparkle:format="markdown">- **Speech engines on any API connection**: under Speech Models › **Custom Server**, pick one of your API connections, an API and a model ID. A proxy or your own server works too, including one on this Mac or your local network. Besides OpenAI's and Gemini's live transcription, there is now the **OpenAI-Compatible Transcription API (After Recording)**, which most OpenAI-compatible servers support: the recording goes up when it ends. The audio goes only to the server of the connection you chose (see the [privacy policy](https://sungminoh.github.io/pages/quickfill/privacy/)).
+- If you already added OpenAI or Gemini Live Transcription, it moves to the new setup on its own.
+- An API key now goes only over https, or in plain http only to this Mac or your local network. A connection with a key on a public `http://` address now stops with that reason instead of sending the key unencrypted.
+- A setting this version can't read now goes back to its default on its own, instead of resetting all your settings.
+
+To update from 1.0.1 or earlier: quit QuickFill from the menu bar, open the DMG and drag QuickFill into Applications, replacing the old copy. Your settings, history and downloaded models are kept.
+
+Requires macOS 15 or later on an Apple silicon Mac.
+
+---
+
+- **아무 API 연결로나 음성 인식**: 음성 인식 모델 › **직접 설정**에서 등록해 둔 API 연결과 API, 모델 ID를 고르세요. 이 Mac이나 로컬 네트워크에 있는 서버를 포함해 프록시나 직접 운영하는 서버도 쓸 수 있습니다. OpenAI·Gemini 실시간 받아쓰기에 더해, 대부분의 OpenAI 호환 서버가 지원하는 **OpenAI 호환 받아쓰기 API(녹음 후)**도 고를 수 있습니다. 이 방식은 녹음이 끝나면 녹음을 올립니다. 음성은 고른 연결의 서버로만 전송됩니다([개인정보처리방침](https://sungminoh.github.io/pages/quickfill/privacy/#ko) 참고).
+- 이미 추가한 OpenAI·Gemini 실시간 받아쓰기는 새 방식으로 저절로 옮겨집니다.
+- 이제 API 키는 https로만 보내며, 암호화되지 않은 http로는 이 Mac이나 로컬 네트워크에만 보냅니다. 키가 있는 연결이 공용 `http://` 주소를 쓰면 키를 그대로 보내지 않고 그 이유를 알리며 멈춥니다.
+- 이 버전이 읽지 못하는 설정 값이 있으면 전체 설정을 초기화하지 않고 그 값만 기본값으로 돌립니다.
+
+1.0.1 이하에서 업데이트하려면: 메뉴 막대에서 QuickFill을 종료하고, DMG를 열어 QuickFill을 응용 프로그램 폴더에 끌어 놓아 기존 앱을 대치하세요. 설정, 기록, 받은 모델은 그대로 남습니다.</description>
+      <enclosure url="https://github.com/sungminoh/quickfill-releases/releases/download/v1.1.1/QuickFill.dmg" length="44611231" type="application/octet-stream" sparkle:edSignature="86ROjWh4jrp8VLFUIBjgeLDcSpSxNueU6qunRuMjcpA86BKD+r1HXYQzbTUBBk3a5Dj0Kbhd6ClA22nww194Cg==" />
+    </item>
+    <item>
       <title>1.1.0</title>
       <pubDate>Mon, 14 Dec 2026 19:40:58 GMT</pubDate>
       <sparkle:version>16</sparkle:version>
