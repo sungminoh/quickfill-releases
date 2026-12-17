@@ -6,6 +6,26 @@
     <description>Updates for QuickFill for Mac</description>
     <language>en</language>
     <item>
+      <title>1.2.0</title>
+      <pubDate>Thu, 17 Dec 2026 01:23:27 GMT</pubDate>
+      <sparkle:version>19</sparkle:version>
+      <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/sungminoh/quickfill-releases/releases/tag/v1.2.0</link>
+      <description sparkle:format="markdown">- **Anonymous usage statistics**: from this version QuickFill counts, anonymously, which features are used and whether they work: how dictations, AI runs and model installs ended, which kind of engine and model they used and how long they took, in ranges; with the app version, Mac model, macOS version, language and country. Never what you dictated, your clipboard, snippets or history, other apps' names, or API connection addresses and keys. **Settings › General › Anonymous Usage Statistics** shows the random ID to quote if you want the data deleted. Details are in the [privacy policy](https://quickfill.eoh-labs.com/privacy/).
+
+To update from 1.0.1 or earlier: quit QuickFill from the menu bar, open the DMG and drag QuickFill into Applications, replacing the old copy. Your settings, history and downloaded models are kept.
+
+Requires macOS 15 or later on an Apple silicon Mac.
+
+---
+
+- **익명 사용 통계**: 이번 버전부터 어떤 기능이 쓰이고 잘 되는지만 익명으로 셉니다. 받아쓰기, AI 실행, 모델 설치의 결과와 엔진·모델의 종류, 걸린 시간의 구간, 그리고 앱 버전, Mac 모델, macOS 버전, 언어, 국가입니다. 받아쓴 글, 클립보드, 스니펫, 기록, 다른 앱 이름, API 연결 주소와 키는 보내지 않습니다. **설정 › 일반 › 익명 사용 통계**에서 데이터 삭제를 요청할 때 쓰는 무작위 ID를 볼 수 있습니다. 자세한 내용은 [개인정보처리방침](https://quickfill.eoh-labs.com/ko/privacy/)에 있습니다.
+
+1.0.1 이하에서 업데이트하려면: 메뉴 막대에서 QuickFill을 종료하고, DMG를 열어 QuickFill을 응용 프로그램 폴더에 끌어 놓아 기존 앱을 대치하세요. 설정, 기록, 받은 모델은 그대로 남습니다.</description>
+      <enclosure url="https://github.com/sungminoh/quickfill-releases/releases/download/v1.2.0/QuickFill.dmg" length="44914473" type="application/octet-stream" sparkle:edSignature="O7l+FjIF8bXGscDj/IFqkfYhdnnJquw+ypqp213xPT2cU0697+o/ieqlgP6YXMIXkqJh5K5YMKJxxyQ7wJd0Aw==" />
+    </item>
+    <item>
       <title>1.1.2</title>
       <pubDate>Wed, 16 Dec 2026 21:55:14 GMT</pubDate>
       <sparkle:version>18</sparkle:version>
