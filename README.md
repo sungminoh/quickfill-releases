@@ -29,7 +29,7 @@ From version 1.0.2, QuickFill checks for a new version once a day and installs i
 
 What you dictate, copy or write never goes to the developer. From version 1.2, QuickFill counts, anonymously, which features are used and whether they work: how dictations, AI runs and model installs ended, which kind of engine and model they used and how long they took, in ranges; with the app version, Mac model, macOS version, language and country. Settings › General › Anonymous Usage Statistics shows the random ID to quote if you want those counts deleted. Earlier versions send nothing.
 
-[Privacy policy](https://sungminoh.github.io/pages/quickfill/privacy/) · [Support](https://sungminoh.github.io/pages/quickfill/support/)
+[Website](https://quickfill.eoh-labs.com/) · [Privacy policy](https://quickfill.eoh-labs.com/privacy/) · [Support](https://quickfill.eoh-labs.com/support/)
 
 ---
 
@@ -51,4 +51,4 @@ Apple 실리콘 Mac, macOS 15 이상이 필요합니다.
 
 1.0.2부터는 하루에 한 번 새 버전을 확인해 설치합니다(설정 › 일반). 1.0.1 이하라면 DMG를 한 번만 더 받아 앱을 바꿔 주세요. 설정, 기록, 모델은 그대로 남습니다. 모든 버전은 [릴리스 페이지](https://github.com/sungminoh/quickfill-releases/releases)에 있습니다.
 
-받아쓰거나 복사하거나 쓴 내용은 개발자에게 가지 않습니다. 1.2부터 어떤 기능이 쓰이고 잘 되는지만 익명으로 셉니다. 받아쓰기, AI 실행, 모델 설치의 결과와 엔진·모델의 종류, 걸린 시간의 구간, 그리고 앱 버전, Mac 모델, macOS 버전, 언어, 국가입니다. 설정 › 일반 › 익명 사용 통계에서 그 집계의 삭제를 요청할 때 쓰는 무작위 ID를 볼 수 있습니다. 이전 버전은 아무것도 보내지 않습니다. 자세한 내용은 [개인정보처리방침](https://sungminoh.github.io/pages/quickfill/privacy/#ko)에 있습니다.
+받아쓰거나 복사하거나 쓴 내용은 개발자에게 가지 않습니다. 1.2부터 어떤 기능이 쓰이고 잘 되는지만 익명으로 셉니다. 받아쓰기, AI 실행, 모델 설치의 결과와 엔진·모델의 종류, 걸린 시간의 구간, 그리고 앱 버전, Mac 모델, macOS 버전, 언어, 국가입니다. 설정 › 일반 › 익명 사용 통계에서 그 집계의 삭제를 요청할 때 쓰는 무작위 ID를 볼 수 있습니다. 이전 버전은 아무것도 보내지 않습니다. 자세한 내용은 [개인정보처리방침](https://quickfill.eoh-labs.com/ko/privacy/)에 있습니다.
