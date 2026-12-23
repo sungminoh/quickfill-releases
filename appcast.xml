@@ -6,6 +6,32 @@
     <description>Updates for QuickFill for Mac</description>
     <language>en</language>
     <item>
+      <title>1.3.0</title>
+      <pubDate>Wed, 23 Dec 2026 11:34:37 GMT</pubDate>
+      <sparkle:version>31</sparkle:version>
+      <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/sungminoh/quickfill-releases/releases/tag/v1.3.0</link>
+      <description sparkle:format="markdown">- **The QuickFill Model, now on the Mac**: QuickFill's own AI runs AI actions, Run Manually and AI cleanup with no model to set up, up to a monthly free amount per Mac. It is the default for AI actions; QuickFill asks once before your text first leaves the Mac, and past the free amount you can go on with your own API key or an on-device model.
+- **Speech recognition on the QuickFill Model**: choose it in Models › Speech Recognition. No download, the text appears as you speak, 30 minutes free each month.
+- **Models in one place**: the sidebar's Models group has Speech Recognition, AI Cleanup, AI Actions and API Connections, each listing its models the same way. API Connections is grouped by provider, with one key for all of a provider's models.
+- A speech engine uses the speech API of its connection's server, and a model you've already added isn't offered again.
+
+To update from 1.0.1 or earlier: quit QuickFill from the menu bar, open the DMG and drag QuickFill into Applications, replacing the old copy. Your settings, history and downloaded models are kept.
+
+Requires macOS 15 or later on an Apple silicon Mac.
+
+---
+
+- **이제 Mac에서도 QuickFill 모델**: QuickFill의 자체 AI가 모델을 설정하지 않아도 AI 액션, 직접 실행, AI 후처리를 처리합니다. Mac마다 매달 무료 사용량까지 쓸 수 있습니다. AI 액션의 기본 모델이며, 글이 처음으로 Mac 밖으로 나가기 전에 한 번 묻습니다. 무료 사용량을 다 쓰면 내 API 키나 기기 안 모델로 이어 쓸 수 있습니다.
+- **QuickFill 모델로 음성 인식**: 모델 › 음성 인식에서 고르면 됩니다. 다운로드 없이 말하는 동안 글이 나타나고, 매달 30분까지 무료입니다.
+- **모델 설정을 한곳에**: 사이드바의 모델 묶음에 음성 인식, AI 후처리, AI 액션, API 연결이 있고, 모두 같은 방식으로 모델을 보여 줍니다. API 연결은 제공자별로 묶여, 제공자마다 키 하나로 모든 모델을 씁니다.
+- 음성 엔진은 연결한 서버의 음성 API를 쓰고, 이미 추가한 모델은 다시 권하지 않습니다.
+
+1.0.1 이하에서 업데이트하려면: 메뉴 막대에서 QuickFill을 종료하고, DMG를 열어 QuickFill을 응용 프로그램 폴더에 끌어 놓아 기존 앱을 대치하세요. 설정, 기록, 받은 모델은 그대로 남습니다.</description>
+      <enclosure url="https://github.com/sungminoh/quickfill-releases/releases/download/v1.3.0/QuickFill.dmg" length="45730248" type="application/octet-stream" sparkle:edSignature="TYU0Y6hv1dvKWnLKbbHdzsztW19sLgCwIUdRMgWROd7Oc/la774+VC3Gl7oWCpFhSgUWnIYljUI3/G3VDmWfBg==" />
+    </item>
+    <item>
       <title>1.2.0</title>
       <pubDate>Thu, 17 Dec 2026 01:23:27 GMT</pubDate>
       <sparkle:version>19</sparkle:version>
