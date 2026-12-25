@@ -6,6 +6,22 @@
     <description>Updates for QuickFill for Mac</description>
     <language>en</language>
     <item>
+      <title>1.4.0</title>
+      <pubDate>Fri, 25 Dec 2026 00:17:23 GMT</pubDate>
+      <sparkle:version>32</sparkle:version>
+      <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/sungminoh/quickfill-releases/releases/tag/v1.4.0</link>
+      <description sparkle:format="markdown">- **Usage statistics**: from this version QuickFill also counts how its own screens are used, under a random ID kept on this Mac: which came up and which of their buttons were pressed, in what order, the problems shown, whether permissions and setup are done, and how dictations, AI runs, model downloads and API connection checks began and ended. Still only fixed codes, never what you dictated or typed, your clipboard, snippets or history, other apps' names, or API connection addresses and keys. You can now turn usage counts off in Settings › General. Details are in the [privacy policy](https://quickfill.eoh-labs.com/privacy/).
+
+Requires macOS 15 or later on an Apple silicon Mac.
+
+---
+
+- **사용 통계**: 이번 버전부터 앱의 화면이 어떻게 쓰이는지도 이 Mac에 두는 무작위 ID로 셉니다. 어떤 화면이 떴고 어떤 버튼을 어떤 순서로 눌렀는지, 앱이 알린 문제, 권한과 설정 상태, 받아쓰기·AI 실행·모델 다운로드·API 연결 확인의 시작과 결과입니다. 여전히 정해진 코드만 보내며, 받아쓰거나 입력한 글, 클립보드, 스니펫, 기록, 다른 앱 이름, API 연결 주소와 키는 보내지 않습니다. 이제 설정 › 일반에서 사용 통계를 끌 수 있습니다. 자세한 내용은 [개인정보처리방침](https://quickfill.eoh-labs.com/ko/privacy/)에 있습니다.</description>
+      <enclosure url="https://github.com/sungminoh/quickfill-releases/releases/download/v1.4.0/QuickFill.dmg" length="46063027" type="application/octet-stream" sparkle:edSignature="Lua5amsi5iHocwkKklN1kSGUbxoLBTz77HaIFeLxdt4vk63px6h/VgiHayjL4Vez5cdyRjuJX0+J48RBh7iUBg==" />
+    </item>
+    <item>
       <title>1.3.0</title>
       <pubDate>Wed, 23 Dec 2026 11:34:37 GMT</pubDate>
       <sparkle:version>31</sparkle:version>
