@@ -6,6 +6,26 @@
     <description>Updates for QuickFill for Mac</description>
     <language>en</language>
     <item>
+      <title>1.5.0</title>
+      <pubDate>Fri, 25 Dec 2026 13:43:43 GMT</pubDate>
+      <sparkle:version>33</sparkle:version>
+      <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/sungminoh/quickfill-releases/releases/tag/v1.5.0</link>
+      <description sparkle:format="markdown">- **AI is now a chat**: Run Manually and Run History are one place, **Chats**. Pick an action or type an instruction, read the answer in the conversation and keep going from there. Runs from the panel are in the same list, and earlier runs appear as chats.
+- **Answers are formatted**: headings, lists, tables, code and formulas (Markdown and TeX).
+- **Chats sync** between your Mac, iPhone and iPad through your own iCloud, once those run 1.5 too. Saving chats can be turned off in Settings.
+- **One model setting**: the model you pick in a chat is the one the panel uses too, and a chat can go on with another model. Before a message goes to a different model than the last answer's, the chat says so.
+
+---
+
+- **AI를 대화로 씁니다**: 직접 실행과 실행 기록이 **대화** 하나로 합쳐졌습니다. 액션을 고르거나 지시를 입력하면 결과가 대화 안에 나오고, 거기서 바로 이어서 지시할 수 있습니다. 패널에서 실행한 것도 같은 목록에 있고, 지난 실행도 대화로 보입니다.
+- **답변을 서식대로 표시**: 제목, 목록, 표, 코드, 수식(마크다운과 TeX)을 제대로 보여 줍니다.
+- **대화 동기화**: 내 iCloud로 Mac, iPhone, iPad 사이에 동기화됩니다. 다른 기기도 1.5여야 합니다. 설정에서 대화 저장을 끌 수 있습니다.
+- **모델 설정은 하나**: 대화에서 고른 모델을 패널도 함께 씁니다. 대화 도중에 다른 모델로 바꿔 이어 갈 수도 있고, 직전 답변과 다른 모델로 보내기 전에는 대화 화면이 알려 줍니다.</description>
+      <enclosure url="https://github.com/sungminoh/quickfill-releases/releases/download/v1.5.0/QuickFill.dmg" length="52452354" type="application/octet-stream" sparkle:edSignature="JeqWAzsgF5wOQzBCy9uNrWhcgSCup8yiVaBXFWOTFo/StQ/WQs5YxZheCzmDcxnimkJKMNlaV7HW5nICdjJDDg==" />
+    </item>
+    <item>
       <title>1.4.0</title>
       <pubDate>Fri, 25 Dec 2026 00:17:23 GMT</pubDate>
       <sparkle:version>32</sparkle:version>
