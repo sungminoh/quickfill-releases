@@ -6,6 +6,24 @@
     <description>Updates for QuickFill for Mac</description>
     <language>en</language>
     <item>
+      <title>1.5.1</title>
+      <pubDate>Sat, 26 Dec 2026 00:01:02 GMT</pubDate>
+      <sparkle:version>35</sparkle:version>
+      <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/sungminoh/quickfill-releases/releases/tag/v1.5.1</link>
+      <description sparkle:format="markdown">- **Very short dictations with Whisper**: a single word such as "yes" no longer comes back empty.
+- **Try Again** after "No speech was recognized." now has Whisper try differently, instead of giving the same empty result.
+- **Usage statistics**: when no speech was recognized, QuickFill also counts how loud the recording was, as one of five steps, to find out why. Never the recording itself. You can turn usage statistics off in Settings › General. Details are in the [privacy policy](https://quickfill.eoh-labs.com/privacy/).
+
+---
+
+- **Whisper의 아주 짧은 받아쓰기**: "네"처럼 한 단어만 말해도 빈 결과가 나오지 않습니다.
+- "인식된 음성이 없습니다." 다음에 **다시 시도**하면, Whisper가 똑같은 빈 결과를 되풀이하지 않고 다른 방식으로 다시 시도합니다.
+- **사용 통계**: 인식된 음성이 없었던 까닭을 알기 위해, 그 녹음이 얼마나 컸는지를 다섯 단계 가운데 하나로 함께 셉니다. 녹음 자체는 보내지 않습니다. 설정 › 일반에서 사용 통계를 끌 수 있습니다. 자세한 내용은 [개인정보처리방침](https://quickfill.eoh-labs.com/ko/privacy/)에 있습니다.</description>
+      <enclosure url="https://github.com/sungminoh/quickfill-releases/releases/download/v1.5.1/QuickFill.dmg" length="52458997" type="application/octet-stream" sparkle:edSignature="6vf9hvRIiVoXDSOXndeZnQqPNKEwg8cDuggYqKDYKr96/HmHrqzx9ZWa3nFVuWf5c85jhFRUt6zaTnGXTXCBBA==" />
+    </item>
+    <item>
       <title>1.5.0</title>
       <pubDate>Fri, 25 Dec 2026 13:43:43 GMT</pubDate>
       <sparkle:version>33</sparkle:version>
