@@ -6,6 +6,20 @@
     <description>Updates for QuickFill for Mac</description>
     <language>en</language>
     <item>
+      <title>1.7.0</title>
+      <pubDate>Sun, 27 Dec 2026 17:18:47 GMT</pubDate>
+      <sparkle:version>40</sparkle:version>
+      <sparkle:shortVersionString>1.7.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/sungminoh/quickfill-releases/releases/tag/v1.7.0</link>
+      <description sparkle:format="markdown">- **Usage statistics**: if you agree in Settings › General, QuickFill also counts more of its buttons and settings, and the steps of a dictation or an AI action from the press to the text with their times, to find where it is slow or fails. It is off until you turn it on. As before, only fixed codes and numbers, never what you say or write. Details are in the [privacy policy](https://quickfill.eoh-labs.com/privacy/).
+
+---
+
+- **사용 통계**: 설정 › 일반에서 동의하면 더 많은 버튼과 설정, 그리고 받아쓰기와 AI 액션이 누른 때부터 글이 들어가기까지 어떤 단계를 언제 거쳤는지도 셉니다. 느리거나 실패하는 곳을 찾기 위한 것이며, 켜기 전에는 꺼져 있습니다. 전과 같이 정해진 코드와 숫자만 보내고, 말하거나 쓴 내용은 보내지 않습니다. 자세한 내용은 [개인정보처리방침](https://quickfill.eoh-labs.com/ko/privacy/)에 있습니다.</description>
+      <enclosure url="https://github.com/sungminoh/quickfill-releases/releases/download/v1.7.0/QuickFill.dmg" length="53159120" type="application/octet-stream" sparkle:edSignature="y77d7fzq7WscEZ8oN+dfCmGwjBXjWnhpp9f2VykgB/B7SWu/IjQuuFANY0XKZqtBhqK+Gidz2C0BmNfH5cRaDQ==" />
+    </item>
+    <item>
       <title>1.6.0</title>
       <pubDate>Sun, 27 Dec 2026 04:48:08 GMT</pubDate>
       <sparkle:version>36</sparkle:version>
