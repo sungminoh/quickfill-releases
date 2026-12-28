@@ -6,6 +6,24 @@
     <description>Updates for QuickFill for Mac</description>
     <language>en</language>
     <item>
+      <title>1.8.0</title>
+      <pubDate>Mon, 28 Dec 2026 09:34:23 GMT</pubDate>
+      <sparkle:version>44</sparkle:version>
+      <sparkle:shortVersionString>1.8.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/sungminoh/quickfill-releases/releases/tag/v1.8.0</link>
+      <description sparkle:format="markdown">- **AI actions understand dictated text better**: words that were misheard, and things you took back, like "at 3, no, 4."
+- **Names and terms from your vocabulary** carry over to AI actions.
+- **The built-in actions are now Correct, Polish and Translate.** Actions you made or changed are still there.
+
+---
+
+- **받아쓴 글을 AI 액션이 더 잘 이해합니다**: 잘못 들린 단어와 "3시, 아니 4시"처럼 고쳐 말한 것을 더 잘 바로잡습니다.
+- **단어장에 넣은 이름과 용어**를 AI 액션에서도 살립니다.
+- **기본 액션을 교정, 다듬기, 번역으로 간추렸습니다.** 직접 만들거나 고친 액션은 그대로 있습니다.</description>
+      <enclosure url="https://github.com/sungminoh/quickfill-releases/releases/download/v1.8.0/QuickFill.dmg" length="53170175" type="application/octet-stream" sparkle:edSignature="ynzeiqOCvzst64UM29oeEsD9ecZ5zd1ql/DFhNHNM1HWfcjCRFFaDq0uSCTNqOUgX/qPVEfBNOWzMGl7X2w7DQ==" />
+    </item>
+    <item>
       <title>1.7.2</title>
       <pubDate>Mon, 28 Dec 2026 01:18:37 GMT</pubDate>
       <sparkle:version>42</sparkle:version>
