@@ -6,6 +6,20 @@
     <description>Updates for QuickFill for Mac</description>
     <language>en</language>
     <item>
+      <title>1.7.2</title>
+      <pubDate>Mon, 28 Dec 2026 01:18:37 GMT</pubDate>
+      <sparkle:version>42</sparkle:version>
+      <sparkle:shortVersionString>1.7.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/sungminoh/quickfill-releases/releases/tag/v1.7.2</link>
+      <description sparkle:format="markdown">- Internal improvements.
+
+---
+
+- 내부 개선.</description>
+      <enclosure url="https://github.com/sungminoh/quickfill-releases/releases/download/v1.7.2/QuickFill.dmg" length="53112885" type="application/octet-stream" sparkle:edSignature="33+69N/p3z0zsToUM+eXWtClCnPflz24gyVJ3dWVCwKNPTACk6EymotSNUi1gQRnubzL9/dMUmbfJI5H5BmmBA==" />
+    </item>
+    <item>
       <title>1.7.1</title>
       <pubDate>Mon, 28 Dec 2026 00:39:29 GMT</pubDate>
       <sparkle:version>41</sparkle:version>
